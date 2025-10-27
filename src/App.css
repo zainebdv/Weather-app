@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', 'Roboto', 'Oxygen', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* Container for search and example components */
+.app > *:not(nav):not(main) {
+  margin: 20px auto;
+  max-width: 800px;
+  width: 90%;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  main {
+    padding: 15px;
+  }
+  
+  .app > *:not(nav):not(main) {
+    width: 95%;
+  }
+}
